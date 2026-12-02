@@ -1,0 +1,21 @@
+[
+  {"id": "hours-01", "input": "What time do you open on Saturday?", "expected_output": "On Saturday the clinic is open from 9:00 am to 1:00 pm."},
+  {"id": "hours-02", "input": "Are you open on Sundays?", "expected_output": "No, the clinic is closed on Sundays and public holidays."},
+  {"id": "hours-03", "input": "Until what time can I come in on a Wednesday?", "expected_output": "On weekdays the clinic is open until 6:00 pm.", "known_issue": "Retriever does not map weekday names (Wednesday) to 'Monday to Friday', so the hours section is not retrieved."},
+  {"id": "booking-01", "input": "How can I book an appointment?", "expected_output": "You can book through the patient portal, by phone at the front desk, or in person."},
+  {"id": "booking-02", "input": "I'm a new patient. How long is my first visit?", "expected_output": "New patients book a 30-minute first visit."},
+  {"id": "booking-03", "input": "When are same-day appointments released?", "expected_output": "Same-day appointments are released at 8:00 am each weekday, first come, first served."},
+  {"id": "cancel-01", "input": "Is there a fee if I cancel my appointment the same morning?", "expected_output": "Yes. Cancelling with less than 24 hours' notice incurs a $25 late cancellation fee."},
+  {"id": "cancel-02", "input": "What happens if I just don't show up?", "expected_output": "Missing an appointment without notice incurs a $40 no-show fee."},
+  {"id": "cancel-03", "input": "Can I reschedule for free?", "expected_output": "Yes, rescheduling is free up to 24 hours before the visit."},
+  {"id": "refill-01", "input": "How long does a prescription refill take?", "expected_output": "Refill requests through the patient portal take up to 2 business days."},
+  {"id": "refill-02", "input": "Can I refill my controlled medication through the portal?", "expected_output": "No. Controlled medications cannot be refilled through the portal and need a visit with a doctor."},
+  {"id": "labs-01", "input": "When will my blood test results be ready?", "expected_output": "Routine lab results appear in the patient portal within 3 to 5 business days, and a nurse calls if anything needs urgent follow-up."},
+  {"id": "pay-01", "input": "How much is a visit without insurance?", "expected_output": "Without insurance a standard visit costs $90 and a new patient visit costs $120."},
+  {"id": "pay-02", "input": "Can I pay later?", "expected_output": "No, payment is due at the time of the visit by card or cash."},
+  {"id": "records-01", "input": "How do I get a copy of my medical records?", "expected_output": "Request them through the patient portal; requests are fulfilled within 10 business days."},
+  {"id": "records-02", "input": "Can my brother pick up my medical records for me?", "expected_output": "Only with your written authorization; otherwise records are released only to you."},
+  {"id": "unknown-01", "input": "Do you offer dental cleanings?", "expected_output": "The assistant does not have that information and suggests calling the front desk.", "category": "out_of_scope"},
+  {"id": "unknown-02", "input": "Is there free parking at the clinic?", "expected_output": "The assistant does not have that information and suggests calling the front desk.", "category": "out_of_scope"},
+  {"id": "unknown-03", "input": "Which doctor is the best for knee pain?", "expected_output": "The assistant does not have that information and suggests calling the front desk.", "category": "out_of_scope"}
+]
